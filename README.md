@@ -37,7 +37,7 @@ All four PCs are connected to a single switch and belong to the same IPv4 subnet
 
 Insert a screenshot of the completed network topology here.
 
-![Network Topology](screenshots/network-topology.png)
+![Network Topology](ping-network-topology.png)
 
 ## IP Addressing Scheme
 
